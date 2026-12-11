@@ -1,9 +1,9 @@
 {
   "spec_version": "0.5",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "source_index": "Irish Statute Book, Acts by year (eISB)",
-  "discovered": 4118,
-  "published": 15710,
+  "discovered": 4119,
+  "published": 15714,
   "excluded": [
     {
       "identifier": "IE-1981-si-319",
@@ -44,6 +44,10 @@
     {
       "identifier": "IE-2026-act-39",
       "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.irishstatutebook.ie/eli/2026/act/39/enacted/en/print"
+    },
+    {
+      "identifier": "IE-2026-act-41",
+      "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.irishstatutebook.ie/eli/2026/act/41/enacted/en/print"
     }
   ],
   "laws_with_version_gaps": 11,
